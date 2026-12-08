@@ -1,5 +1,5 @@
 # Lecture-Sample-Wonjun-No
-이 프로젝트는 '인공지능기초-인공신경망의 학습 원리' 시범강의를 위한 실습코드입니다.
+이 프로젝트는 '인공지능기초' 시범강의를 위한 실습코드입니다.
 
 # 실습자료
 ### `notebook/W08_artificial_neural_networks.ipynb`
